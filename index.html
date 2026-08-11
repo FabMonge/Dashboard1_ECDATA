@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@700;800&display=swap" rel="stylesheet">
+<title>Fuerza Popular: Dashboard de participación electoral</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 24px 16px 40px;
+    background: #ffffff;
+    color: #1a1a1a;
+  }
+  .main-title {
+    font-family: 'Poppins', 'Quicksand', 'Segoe UI', sans-serif;
+    font-size: 2.4rem;
+    line-height: 1.2;
+    font-weight: 800;
+    text-align: center;
+    max-width: 1100px;
+    margin: 0 auto 48px;
+  }
+  .section {
+    max-width: 1100px;
+    margin: 0 auto 56px;
+  }
+  .section-header {
+    margin: 0 auto 20px;
+  }
+  h1 {
+    font-family: 'Poppins', 'Quicksand', 'Segoe UI', sans-serif;
+    font-size: 1.9rem;
+    line-height: 1.3;
+    margin: 0 0 6px;
+    font-weight: 800;
+    text-align: center;
+  }
+  .deck {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #333;
+    margin: 0 0 4px;
+    text-align: center;
+  }
+  .subtitle {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #555;
+    margin: 0;
+    text-align: center;
+  }
+
+  /* Grid 2x2 + fila completa (para mapas) */
+  .grid {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    column-gap: 24px;
+    row-gap: 8px;
+  }
+  .map-cell {
+    min-width: 0;
+  }
+  .map-cell iframe {
+    width: 100%;
+    border: none;
+  }
+  .map-cell.full-row {
+    grid-column: 1 / -1;
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  /* Stack vertical (para gráficos Flourish) */
+  .stack {
+    max-width: 800px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+  .chart-cell {
+    min-width: 0;
+  }
+  .chart-cell.full-row {
+    grid-column: 1 / -1;
+    max-width: 520px;
+    margin: 0 auto;
+    width: 100%;
+  }
+  .single-chart {
+    max-width: 800px;
+    margin: 0 auto;
+  }
+
+  .divider {
+    max-width: 1100px;
+    margin: 0 auto 56px;
+    border: none;
+    border-top: 1px solid #e2e2e2;
+  }
+
+  .analysis-title {
+    font-family: 'Poppins', 'Quicksand', 'Segoe UI', sans-serif;
+    font-size: 1.9rem;
+    line-height: 1.3;
+    margin: 0 0 20px;
+    font-weight: 800;
+    text-align: center;
+  }
+  .analysis-list {
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 22px;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1a1a1a;
+  }
+  .analysis-list li {
+    margin-bottom: 16px;
+  }
+  .analysis-list li:last-child {
+    margin-bottom: 0;
+  }
+
+  .source {
+    max-width: 1100px;
+    margin: 20px auto 0;
+    font-size: 0.85rem;
+    color: #666;
+    text-align: center;
+  }
+
+  @media (max-width: 700px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+</head>
+<body>
+
+<h1 class="main-title">FUERZA POPULAR EN LA POLÍTICA SUBNACIONAL - ECDATA</h1>
+
+<!-- 1. Evolución de candidaturas -->
+<div class="section">
+  <div class="section-header">
+    <h1>¿Cómo varió la cantidad de candidaturas de Fuerza Popular<br>a nivel subnacional?</h1>
+    <p class="subtitle">Pasa el cursor por las líneas para ver el año.</p>
+  </div>
+
+  <div class="grid" style="max-width: 800px;">
+    <div class="chart-cell">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933184"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933184/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+    <div class="chart-cell">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933238"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933238/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+    <div class="chart-cell full-row">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933243"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933243/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 2. Gráfico individual -->
+<div class="section">
+  <div class="single-chart">
+    <div class="flourish-embed flourish-chart" data-src="visualisation/29932911"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29932911/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 3. Mapas por regiones -->
+<div class="section">
+  <div class="section-header">
+    <h1>Elecciones de gobiernos regionales: Regiones del Perú en las que participó Fuerza Popular</h1>
+    <p class="subtitle">Pasa el cursor por los mapas para ver los departamentos.</p>
+  </div>
+
+  <div class="grid">
+    <div class="map-cell">
+      <iframe title="2010" aria-label="Choropleth map" id="datawrapper-chart-G1GDQ" src="https://datawrapper.dwcdn.net/G1GDQ/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="775" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2014" aria-label="Choropleth map" id="datawrapper-chart-zmnKB" src="https://datawrapper.dwcdn.net/zmnKB/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="774" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2018" aria-label="Choropleth map" id="datawrapper-chart-k7Zd5" src="https://datawrapper.dwcdn.net/k7Zd5/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="774" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2022" aria-label="Choropleth map" id="datawrapper-chart-KY3FB" src="https://datawrapper.dwcdn.net/KY3FB/5/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="774" data-external="1"></iframe>
+    </div>
+    <div class="map-cell full-row">
+      <iframe title="2026" aria-label="Choropleth map" id="datawrapper-chart-QgHJh" src="https://datawrapper.dwcdn.net/QgHJh/5/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="774" data-external="1"></iframe>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 4. Gráficos circulares (performance) -->
+<div class="section">
+  <div class="section-header">
+    <h1>Performance de Fuerza Popular en las elecciones subnacionales</h1>
+    <p class="subtitle">Pasa el cursor por los gráficos para ver el número de circunscripciones ganadas o perdidas.</p>
+  </div>
+
+  <div class="stack">
+    <div class="chart-cell">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933559"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933559/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+    <div class="chart-cell">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933689"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933689/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+    <div class="chart-cell">
+      <div class="flourish-embed flourish-chart" data-src="visualisation/29933719"><script src="https://public.flourish.studio/resources/embed.js"></script><noscript><img src="https://public.flourish.studio/visualisation/29933719/thumbnail" width="100%" alt="chart visualization" /></noscript></div>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 5. Mapas de Lima Metropolitana -->
+<div class="section">
+  <div class="section-header">
+    <h1>¿A qué distritos de Lima Metropolitana postuló Fuerza Popular?</h1>
+    <p class="deck">El partido de Keiko Fujimori nunca ha ganado una alcaldía en la capital.</p>
+    <p class="subtitle">Pasa el cursor por los mapas para ver los distritos.</p>
+  </div>
+
+  <div class="grid">
+    <div class="map-cell">
+      <iframe title="2010" aria-label="Choropleth map" id="datawrapper-chart-StCKe" src="https://datawrapper.dwcdn.net/StCKe/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="792" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2014" aria-label="Choropleth map" id="datawrapper-chart-lroQR" src="https://datawrapper.dwcdn.net/lroQR/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="791" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2018" aria-label="Choropleth map" id="datawrapper-chart-Urg79" src="https://datawrapper.dwcdn.net/Urg79/1/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="791" data-external="1"></iframe>
+    </div>
+    <div class="map-cell">
+      <iframe title="2022" aria-label="Choropleth map" id="datawrapper-chart-vB1th" src="https://datawrapper.dwcdn.net/vB1th/2/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="791" data-external="1"></iframe>
+    </div>
+    <div class="map-cell full-row">
+      <iframe title="2026" aria-label="Choropleth map" id="datawrapper-chart-yrBpr" src="https://datawrapper.dwcdn.net/yrBpr/4/" scrolling="no" frameborder="0" style="width: 0; min-width: 100% !important; border: none;" height="774" data-external="1"></iframe>
+    </div>
+  </div>
+</div>
+
+<hr class="divider">
+
+<!-- 6. Análisis -->
+<div class="section">
+  <h1 class="analysis-title">ANÁLISIS</h1>
+  <ul class="analysis-list">
+    <li>Pese al crecimiento del partido, Fuerza popular ha presentado uno de los menores números de candidatos a las elecciones subnacionales desde su fundación. Aunque en el proceso electoral del 2022 hubo un leve repunte, principalmente por el aumento de listas presentadas a nivel distrital -pasó de 144 a 221-, la tendencia general en el número de candidaturas del partido ha ido a la baja.</li>
+    <li>Sumando los postulantes a gobernador regional, alcalde provincial y alcalde distrital, en las elecciones de este octubre próximo el fujimorismo tendrá en carrera a 274 candidatos, menos de la mitad de los presentados la primera vez que participó en política subnacional, y 70% menos que los 877 que presentó en el 2012.</li>
+    <li>Para este proceso electoral, FP presentó candidatos a gobernador regional en nueve regiones, solo una más de las exigidas por el mínimo legal. Es el número más bajo de candidaturas para este cargo en la historia del partido.</li>
+    <li>Desde el 2022, las regiones con candidatos de FP se concentran, principalmente, en la costa y oriente del país.</li>
+    <li>En su historia, FP solo ha ganado 3 de los 44 GORE a los que postuló desde 2010, todos en el 2014.</li>
+    <li>FP solo ha ganado 14 alcaldías provinciales de las 304 postuladas desde 2010.</li>
+    <li>A nivel provincial, FP solo colocó listas en cuatro provincias, cuatro más del mínimo exigido por ley.</li>
+    <li>Para esta elección, ha presentado candidatos en 221 alcaldías distritales a nivel nacional. La cifra es mayor que en los comicios del 2022 (144), pero no logra acercarse a las alcanzadas en procesos previos.</li>
+    <li>El número de distritos del país con candidaturas de FP se redujo casi en 60% entre el 2010 y el 2026.</li>
+    <li>En los distritos de Lima Metropolitana, bastión del fujimorismo en elecciones nacionales, la participación del fujimorismo también ha ido en descenso. Para esta elección, solo competirán para diez alcaldías distritales, menos de la mitad que en los comicios del 2022 (24).</li>
+    <li>En toda la historia de Fuerza Popular, el partido nunca ha obtenido una alcaldía distrital en la capital.</li>
+  </ul>
+</div>
+
+<p class="source">Fuente: ONPE, JNE. Elaborado por: ECData</p>
+
+<script type="text/javascript">
+(function(){
+  function e(){
+    window.addEventListener('message', function(e){
+      if (e.data['datawrapper-height'] !== undefined) {
+        var t = document.querySelectorAll('iframe');
+        for (var n in e.data['datawrapper-height']) {
+          for (var r = 0, i; i = t[r]; r++) {
+            if (i.contentWindow === e.source) {
+              var a = e.data['datawrapper-height'][n] + 'px';
+              i.style.height = a;
+            }
+          }
+        }
+      }
+    });
+  }
+  e();
+})();
+</script>
+
+</body>
+</html>
